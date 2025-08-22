@@ -1,4 +1,7 @@
-package exercicio
+package questao2
+
+import kotlin.collections.iterator
+
 //imprima seu conteúdo conforme mostrado na saída.
 fun main (){
     val familiaMap: MutableMap<String, String> = mutableMapOf(Pair("Pai",

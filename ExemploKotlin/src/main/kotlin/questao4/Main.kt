@@ -1,4 +1,7 @@
-package exercicio
+package questao4
+
+import questao3.cat
+import questao3.soma
 
 fun main() {
     println(xpto(2, 3, ::soma))

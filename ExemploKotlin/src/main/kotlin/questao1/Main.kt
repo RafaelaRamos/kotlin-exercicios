@@ -1,4 +1,4 @@
-package exercicio
+package questao1
 
 /* exercicio 1 da lista de introdução ao Kotlin */
 fun main() {

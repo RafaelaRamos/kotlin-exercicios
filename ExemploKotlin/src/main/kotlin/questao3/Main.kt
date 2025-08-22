@@ -1,4 +1,4 @@
-package exercicio
+package questao3
 
 fun soma(i: Int, j: Int) = i + j
 fun cat(i: String, j: String): String = "${i}${j}"

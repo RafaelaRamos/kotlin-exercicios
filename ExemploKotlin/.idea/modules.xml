@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ListaExercicioKotlin.iml" filepath="$PROJECT_DIR$/ListaExercicioKotlin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ExemploKotlin.iml" filepath="$PROJECT_DIR$/ExemploKotlin.iml" />
     </modules>
   </component>
 </project>
